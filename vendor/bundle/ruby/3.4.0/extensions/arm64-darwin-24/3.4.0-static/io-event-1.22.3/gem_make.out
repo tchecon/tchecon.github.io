@@ -1,0 +1,120 @@
+current directory: /Users/tchuang/Documents/GitHub/tchecon.github.io/vendor/bundle/ruby/3.4.0/gems/io-event-1.22.3/ext
+/Users/tchuang/.rubies/ruby-3.4.1/bin/ruby extconf.rb
+checking for whether -Wall is accepted as CFLAGS... no
+checking for whether -Wno-unknown-pragmas is accepted as CFLAGS... no
+checking for whether -std=c99 is accepted as CFLAGS... no
+checking for rb_ext_ractor_safe()... yes
+checking for &rb_fiber_transfer()... yes
+checking for ruby/io/buffer.h... yes
+checking for -luring... no
+checking for sys/epoll.h... no
+checking for sys/event.h... yes
+checking for sys/wait.h... yes
+checking for sys/eventfd.h... no
+checking for rb_io_descriptor()... yes
+checking for rb_process_status_for()... no
+checking for &rb_process_status_wait()... yes
+checking for rb_fiber_current()... yes
+checking for &rb_fiber_raise()... yes
+checking for epoll_pwait2(0, 0, 0, 0, 0) in sys/epoll.h... no
+checking for rb_fiber_scheduler_blocking_operation_extract()... no
+creating extconf.h
+creating Makefile
+
+current directory: /Users/tchuang/Documents/GitHub/tchecon.github.io/vendor/bundle/ruby/3.4.0/gems/io-event-1.22.3/ext
+make DESTDIR\= sitearchdir\=./.gem.20261217-37478-jdaxkj sitelibdir\=./.gem.20261217-37478-jdaxkj clean
+
+current directory: /Users/tchuang/Documents/GitHub/tchecon.github.io/vendor/bundle/ruby/3.4.0/gems/io-event-1.22.3/ext
+make DESTDIR\= sitearchdir\=./.gem.20261217-37478-jdaxkj sitelibdir\=./.gem.20261217-37478-jdaxkj
+compiling ./io/event/event.c
+In file included from ./io/event/event.c:4:
+In file included from ./io/event/event.h:6:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby.h:38:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/ruby.h:28:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic.h:24:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic/char.h:29:
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rstring.h:398:24: warning: default initialization of an object of type 'struct RString' with const member leaves the object uninitialized [-Wdefault-const-init-field-unsafe]
+  398 |         struct RString retval;
+      |                        ^
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rbasic.h:86:17: note: member 'klass' declared 'const' here
+   86 |     const VALUE klass;
+      |                 ^
+1 warning generated.
+compiling ./io/event/time.c
+In file included from ./io/event/time.c:4:
+In file included from ./io/event/time.h:6:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby.h:38:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/ruby.h:28:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic.h:24:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic/char.h:29:
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rstring.h:398:24: warning: default initialization of an object of type 'struct RString' with const member leaves the object uninitialized [-Wdefault-const-init-field-unsafe]
+  398 |         struct RString retval;
+      |                        ^
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rbasic.h:86:17: note: member 'klass' declared 'const' here
+   86 |     const VALUE klass;
+      |                 ^
+1 warning generated.
+compiling ./io/event/fiber.c
+In file included from ./io/event/fiber.c:4:
+In file included from ./io/event/fiber.h:6:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby.h:38:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/ruby.h:28:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic.h:24:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic/char.h:29:
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rstring.h:398:24: warning: default initialization of an object of type 'struct RString' with const member leaves the object uninitialized [-Wdefault-const-init-field-unsafe]
+  398 |         struct RString retval;
+      |                        ^
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rbasic.h:86:17: note: member 'klass' declared 'const' here
+   86 |     const VALUE klass;
+      |                 ^
+1 warning generated.
+compiling ./io/event/selector/selector.c
+In file included from ./io/event/selector/selector.c:4:
+In file included from ./io/event/selector/selector.h:6:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby.h:38:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/ruby.h:28:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic.h:24:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic/char.h:29:
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rstring.h:398:24: warning: default initialization of an object of type 'struct RString' with const member leaves the object uninitialized [-Wdefault-const-init-field-unsafe]
+  398 |         struct RString retval;
+      |                        ^
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rbasic.h:86:17: note: member 'klass' declared 'const' here
+   86 |     const VALUE klass;
+      |                 ^
+1 warning generated.
+compiling ./io/event/selector/kqueue.c
+In file included from ./io/event/selector/kqueue.c:4:
+In file included from ./io/event/selector/kqueue.h:6:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby.h:38:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/ruby.h:28:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic.h:24:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic/char.h:29:
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rstring.h:398:24: warning: default initialization of an object of type 'struct RString' with const member leaves the object uninitialized [-Wdefault-const-init-field-unsafe]
+  398 |         struct RString retval;
+      |                        ^
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rbasic.h:86:17: note: member 'klass' declared 'const' here
+   86 |     const VALUE klass;
+      |                 ^
+1 warning generated.
+compiling ./io/event/interrupt.c
+In file included from ./io/event/interrupt.c:4:
+In file included from ./io/event/interrupt.h:6:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby.h:38:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/ruby.h:28:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic.h:24:
+In file included from /Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/arithmetic/char.h:29:
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rstring.h:398:24: warning: default initialization of an object of type 'struct RString' with const member leaves the object uninitialized [-Wdefault-const-init-field-unsafe]
+  398 |         struct RString retval;
+      |                        ^
+/Users/tchuang/.rubies/ruby-3.4.1/include/ruby-3.4.0/ruby/internal/core/rbasic.h:86:17: note: member 'klass' declared 'const' here
+   86 |     const VALUE klass;
+      |                 ^
+1 warning generated.
+linking shared-object IO_Event.bundle
+
+current directory: /Users/tchuang/Documents/GitHub/tchecon.github.io/vendor/bundle/ruby/3.4.0/gems/io-event-1.22.3/ext
+make DESTDIR\= sitearchdir\=./.gem.20261217-37478-jdaxkj sitelibdir\=./.gem.20261217-37478-jdaxkj install
+/usr/bin/install -c -m 0755 IO_Event.bundle ./.gem.20261217-37478-jdaxkj
+
+current directory: /Users/tchuang/Documents/GitHub/tchecon.github.io/vendor/bundle/ruby/3.4.0/gems/io-event-1.22.3/ext
+make DESTDIR\= sitearchdir\=./.gem.20261217-37478-jdaxkj sitelibdir\=./.gem.20261217-37478-jdaxkj clean
